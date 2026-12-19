@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    nav a { margin-right: 10px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="hobbies.html">Hobbies</a>
+    <a href="goals.html">Goals</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <h1>Contact</h1>
+  <input id="name" type="text" placeholder="Your name">
+  <button onclick="sayHi()">Submit</button>
+  <p id="out"></p>
+
+  <script>
+    function sayHi() {
+      var n = document.getElementById("name").value;
+      document.getElementById("out").innerHTML = "Hello, " + n;
+    }
+  </script>
+</body>
+</html>
