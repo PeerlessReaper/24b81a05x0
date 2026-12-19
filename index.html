@@ -1,14 +1,30 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
+  <title>Home</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    nav a { margin-right: 10px; }
+  </style>
 </head>
 <body>
-    <h1>My first application</h1>
-    <button id="btn">Click me</button>
-    <p id="in">Count is 0</p>
-<script src="script.js"></script>
+  <nav> 
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="hobbies.html">Hobbies</a>
+    <a href="goals.html">Goals</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <h1>Home</h1>
+  <p id="msg">Welcome to my 5-page website.</p>
+  <button onclick="changeMsg()">Click Me</button>
+
+  <script>
+    function changeMsg() {
+      document.getElementById("msg").innerHTML = "Button clicked!";
+    }
+  </script>
+>>>>>>> e2d6e03b09b80680881bac47f2467a1bd7375b38
 </body>
 </html>

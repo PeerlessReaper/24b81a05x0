@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Goals</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    nav a { margin-right: 10px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="hobbies.html">Hobbies</a>
+    <a href="goals.html">Goals</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <h1>Goals</h1>
+  <p>Count: <span id="num">0</span></p>
+  <button onclick="addOne()">+1 Goal Checked</button>
+
+  <script>
+    var count = 0;
+    function addOne() {
+      count = count + 1;
+      document.getElementById("num").innerHTML = count;
+    }
+  </script>
+</body>
+</html>
